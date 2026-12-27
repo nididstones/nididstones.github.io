@@ -38,6 +38,30 @@
   .btn.primary{background:var(--accent2);color:#17102b;border-color:var(--accent2)}
   footer{margin-top:56px;color:var(--muted);font-size:14px;border-top:1px solid var(--border);padding-top:20px}
   code{background:#0a0d13;border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:13px}
+
+  /* cyber-tabby style: circuit traces, tabby stripes, violet glow */
+  body{background:
+    radial-gradient(900px 500px at 85% -10%,rgba(124,58,237,.35) 0%,transparent 60%),
+    radial-gradient(700px 420px at -10% 30%,rgba(244,114,182,.14) 0%,transparent 55%),
+    var(--bg)}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='none' stroke='%23a78bfa' stroke-width='1.4'%3E%3Cpath d='M10 90h60l20-20h80M90 10v50l20 20v90M10 170h70l20-20'/%3E%3Ccircle cx='10' cy='90' r='4'/%3E%3Ccircle cx='170' cy='70' r='4'/%3E%3Ccircle cx='90' cy='10' r='4'/%3E%3Ccircle cx='110' cy='170' r='4'/%3E%3C/g%3E%3C/svg%3E")}
+  .wrap{position:relative}
+  h1{background:linear-gradient(92deg,#f4f4f8 10%,var(--silver) 45%,var(--accent2) 80%,var(--pink));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  h1 .orange{color:transparent}
+  .card{backdrop-filter:blur(6px);box-shadow:0 10px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);
+    transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent2)}
+  .card::before{content:"";display:block;height:6px;border-radius:6px;margin:-6px 0 14px;
+    background:repeating-linear-gradient(115deg,var(--silver) 0 10px,#3a3f4d 10px 16px,transparent 16px 26px);opacity:.55}
+  .pill{border-color:rgba(167,139,250,.5);background:rgba(124,58,237,.14)}
+  .pill.orange{color:var(--pink);border-color:rgba(244,114,182,.5);background:rgba(244,114,182,.10)}
+  .avatar{animation:glow 3.2s ease-in-out infinite}
+  @keyframes glow{0%,100%{box-shadow:0 0 34px rgba(167,139,250,.40),0 0 8px rgba(244,114,182,.45)}
+    50%{box-shadow:0 0 58px rgba(167,139,250,.65),0 0 14px rgba(244,114,182,.65)}}
+  .btn{transition:border-color .15s ease,box-shadow .15s ease}
+  .btn:hover{box-shadow:0 0 18px rgba(167,139,250,.35)}
 </style>
 </head>
 <body>
