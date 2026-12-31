@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pi Puzzle Daily — 3-Minute Crypto Safety Quest</title>
+<meta name="description" content="A free daily 5-question quest for Pi Pioneers: spot scams, protect your wallet, and keep your streak. No payments, no rewards promised, no seed phrases ever.">
+<meta property="og:title" content="Pi Puzzle Daily">
+<meta property="og:description" content="Spot the scam. Protect your wallet. Keep the streak. A 3-minute daily quest for Pi Pioneers.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pi Puzzle Daily">
+<meta name="twitter:description" content="Spot the scam. Protect your wallet. Keep the streak.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <img class="logo" src="logo.svg" alt="Pi Puzzle Daily logo">
+    <div>
+      <p class="kicker">FREE DAILY QUEST · NO PAYMENTS</p>
+      <h1>Pi Puzzle Daily</h1>
+      <p class="sub">Spot the scam. Protect your wallet. Keep the streak. 🦞🐈</p>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Your progress">
+    <div><span id="streak">0</span><small>day streak</small></div>
+    <div><span id="totalScore">0</span><small>total score</small></div>
+    <div><span id="badge">—</span><small>badge</small></div>
+    <div><span id="countdown">—</span><small>next quest</small></div>
+  </section>
+
+  <section class="card" id="authCard">
+    <p id="authStatus">Playing as guest. Pi Sign-in is optional in this demo and never asks for payments or seed phrases.</p>
+    <button id="piSignIn" class="btn ghost" type="button">Sign in with Pi</button>
+  </section>
+
+  <section class="card" id="questCard" aria-live="polite">
+    <div class="row"><strong id="questTitle">Today's quest</strong><span id="progressText">0 / 5</span></div>
+    <div class="bar"><i id="progressBar"></i></div>
+    <p id="category" class="kicker"></p>
+    <h2 id="question">Loading…</h2>
+    <div id="answers" class="answers"></div>
+    <p id="feedback" class="feedback" role="status"></p>
+    <button id="nextBtn" class="btn" type="button" hidden>Next question</button>
+  </section>
+
+  <section class="card" id="resultCard" hidden>
+    <h2 id="resultTitle">Quest complete</h2>
+    <p id="resultText"></p>
+    <pre id="shareText" class="share"></pre>
+    <div class="row wrap-row">
+      <button id="copyShare" class="btn" type="button">Copy share card</button>
+      <a class="btn ghost" id="shareX" target="_blank" rel="noopener" href="https://x.com/intent/post?text=Pi%20Puzzle%20Daily">Share on X</a>
+    </div>
+    <p class="muted">Come back tomorrow for 5 new questions. Same quest for everyone, seeded by date.</p>
+  </section>
+
+  <section class="card safety">
+    <h2>Golden rules</h2>
+    <ul>
+      <li>Never share your seed phrase / passphrase — with anyone, ever.</li>
+      <li>Real support will never DM you first asking for keys or payments.</li>
+      <li>If it promises guaranteed returns, it is a scam until proven otherwise.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Built by NDS · Bitcoin Puzzle #140 hunter · <a href="https://x.com/nididstones" target="_blank" rel="noopener">X @nididstones</a> · <a href="privacy.html">Privacy</a></p>
+    <p class="muted">Educational only. No financial advice, no token, no rewards, no payments, no custody.</p>
+  </footer>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
