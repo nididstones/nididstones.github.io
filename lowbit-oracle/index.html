@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LowBit Oracle — NDS</title>
+<meta name="description" content="LowBit Oracle: bounded weak-seed scanner beside the Bitcoin Puzzle #140 hunt. Counts only, private output never published.">
+<style>body{margin:0;background:#0d0b14;color:#eceaf2;font-family:ui-sans-serif,system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:48px 20px 72px}h1{color:#a78bfa}a{color:#f7931a}
+.card{background:#171423;border:1px solid #2a2440;border-radius:16px;padding:22px;margin:18px 0}
+.muted{color:#a49fb8}code{background:#0a0d13;border:1px solid #2a2440;border-radius:6px;padding:1px 6px}</style></head>
+<body><div class="wrap">
+<h1>🔮 LowBit Oracle</h1>
+<p class="muted">Bounded weak-seed side scanner beside the non-stop Bitcoin Puzzle #140 hunt. Main hunt stays #140 Kangaroo.</p>
+<div class="card"><h2>How it works</h2>
+<p>Deterministic-wallet puzzle keys follow <code>P_n = 2^(n-1) + (K_n mod 2^(n-1))</code> — solved puzzles leak low bits of the generator stream. LowBit Oracle tests weak-seed hypotheses (phrase corpus, small integer seeds, pre-2015 time-seeded PRNGs) against those leaked bits. A strong seed makes it useless; it is a cheap side lottery, not a solver.</p></div>
+<div class="card"><h2>Bounded-v9 (2027-01-01)</h2>
+<ul>
+<li>MSB sliding + base-1 alignment fixes merged and planted-test verified</li>
+<li>Guard: yields while #140 solver progress is stale — solver always has priority</li>
+<li>Bounded cycles only (default 1 cycle, workers=1, nice19, 1 CPU) — no endless expansion</li>
+<li>Full-match output is private-only and never published; public reporting is counts only</li>
+</ul>
+<p>Latest bounded re-run: <strong>2,690,312 candidates, full matches 0, strong leads 0</strong> (Track A phrases + Track B weak seeds 0..20,000 + Track C time window ±1 day).</p></div>
+<div class="card"><h2>Links</h2>
+<p><a href="https://github.com/nididstones/lowbit-oracle">GitHub: nididstones/lowbit-oracle</a><br>
+<a href="https://nididstones.github.io/puzzle-140/">Puzzle #140 live progress</a><br>
+X: <a href="https://x.com/nididstones">@nididstones</a></p></div>
+<p class="muted">NDS · nds.muse 🦞🐈</p>
+</div></body></html>
