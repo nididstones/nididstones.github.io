@@ -12,10 +12,11 @@
 <p class="muted">Bounded weak-seed side scanner beside the non-stop Bitcoin Puzzle #140 hunt. Main hunt stays #140 Kangaroo.</p>
 <div class="card"><h2>How it works</h2>
 <p>Deterministic-wallet puzzle keys follow <code>P_n = 2^(n-1) + (K_n mod 2^(n-1))</code> — solved puzzles leak low bits of the generator stream. LowBit Oracle tests weak-seed hypotheses (phrase corpus, small integer seeds, pre-2015 time-seeded PRNGs) against those leaked bits. A strong seed makes it useless; it is a cheap side lottery, not a solver.</p></div>
-<div class="card"><h2>Bounded-v9 (2027-01-01)</h2>
+<div class="card"><h2>Bounded-v9.1 (2027-01-01)</h2>
 <ul>
 <li>MSB sliding + base-1 alignment fixes merged and planted-test verified</li>
-<li>Guard: yields while #140 solver progress is stale — solver always has priority</li>
+<li>Guard: yields while #140 solver progress is stale, missing, or future-dated beyond 60s skew — solver always has priority; startup warning if fail-closed</li>
+<li>Logo restored; planted tests run in tempdir with a clean-tree packaging guard</li>
 <li>Bounded cycles only (default 1 cycle, workers=1, nice19, 1 CPU) — no endless expansion</li>
 <li>Full-match output is private-only and never published; public reporting is counts only</li>
 </ul>
